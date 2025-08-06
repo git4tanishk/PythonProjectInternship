@@ -1,0 +1,1 @@
+bot_value=random.choice(remaing)
